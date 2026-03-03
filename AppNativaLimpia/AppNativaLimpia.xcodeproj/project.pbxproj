@@ -345,7 +345,7 @@
 /* Begin XCRemoteSwiftPackageReference section */
 		A98ADBFD2F56E60000104688 /* XCRemoteSwiftPackageReference "RNSDK-iOS-SPM" */ = {
 			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "git@github.com:AlejandroCaralt/RNSDK-iOS-SPM.git";
+			repositoryURL = "https://github.com/AlejandroCaralt/RNSDK-iOS-SPM.git";
 			requirement = {
 				kind = upToNextMajorVersion;
 				minimumVersion = 1.0.0;
